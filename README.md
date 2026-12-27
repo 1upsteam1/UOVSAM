@@ -111,7 +111,7 @@ python -m unittest discover -s tests -v
 python -m uovsam --help
 ```
 
-## 🗂️ Data Preparation
+## 📂 Data Preparation
 
 The repository includes empty directories under [datasets/](datasets) and [models/](models). Download only the datasets you plan to evaluate. For external storage, pass `--data-root` and `--models` with the paths to the corresponding parent directories.
 
