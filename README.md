@@ -26,6 +26,12 @@
 **UOVSAM** bridges the gap between spatial localization and semantic recognition by recalibrating SAM3 proposals across the full vocabulary with SigLIP2, enabling unified training-free underwater instance and semantic segmentation.
 
 <p align="center">
+  <a href="assets/intro_2.jpg">
+    <img src="assets/intro_2.jpg" width="100%" alt="Figure 2. SAM3, SigLIP2 and UOVSAM compared on underwater clownfish segmentation.">
+  </a>
+</p>
+
+<p align="center">
   <a href="assets/method.jpg">
     <img src="assets/method.jpg" width="100%" alt="UOVSAM architecture showing vocabulary-wide regional calibration, instance arbitration and semantic aggregation.">
   </a>
