@@ -70,7 +70,7 @@
 
 ### 1. Installation
 
-Linux · Python 3.12 · PyTorch 2.10 · CUDA 12.8 · BF16-capable GPU
+Linux · Python 3.12 · PyTorch 2.10 · CUDA 12.8
 
 ```bash
 git clone https://github.com/1upsteam1/UOVSAM.git
@@ -121,8 +121,6 @@ Follow the [UOVSBench instructions](https://github.com/LiBingyu01/Earth2Ocean#da
 | USIS10K | 3,190 | 7 | `USIS10K_val_test/img/*.jpg` | `USIS10K_val_test/mask/` |
 | USIS16K | 16,151 | 158 | `USIS16K/WaterOVS_TF/images/*.jpg` | `USIS16K/WaterOVS_TF/masks/` |
 | AquaOV255 | 20,722 | 254 | `AquaOV255/images/*.jpg` | `AquaOV255/masks/` |
-
-The evaluator ignores labels 255 and 65535. It applies the AquaOV255 corrections in memory by skipping `Catfish_112` and remapping 254 to 206 in `Lanternfish_001` through `Lanternfish_003`. Source masks stay unchanged.
 
 </details>
 
