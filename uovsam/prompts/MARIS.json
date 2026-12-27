@@ -1,0 +1,1160 @@
+{
+  "names": [
+    "Diver",
+    "Swimmer",
+    "Geoduck",
+    "Linckia Laevigata",
+    "Electric Ray",
+    "Great White Shark",
+    "Whale Shark",
+    "Hammerhead Shark",
+    "Thresher Shark",
+    "Sea Dragon",
+    "Hippocampus",
+    "Moray Eel",
+    "Lionfish",
+    "Trumpetfish",
+    "Flounder",
+    "Frogfish",
+    "Sailfish",
+    "Enoplosus Armatus",
+    "Pseudanthias Pleurotaenia",
+    "Atlantic Spadefish",
+    "Spotted Drum",
+    "Threespot Angelfish",
+    "Chromis Dimidiata",
+    "Redsea Bannerfish",
+    "Heniochus Varius",
+    "Maldives Damselfish",
+    "Scissortail Sergeant",
+    "Fire Goby",
+    "Porcupinefish",
+    "Yellow Boxfish",
+    "Blackspotted Puffer",
+    "Blue Parrotfish",
+    "Pomacentrus Sulfureus",
+    "Lunar Fusilier",
+    "Ocellaris Clownfish",
+    "Cinnamon Clownfish",
+    "Pink Anemonefish",
+    "Orange Skunk Clownfish",
+    "Giant Wrasse",
+    "Blue-spotted Wrasse",
+    "Slingjaw Wrasse",
+    "Red-breasted Wrasse",
+    "Peacock Grouper",
+    "Redmouth Grouper",
+    "Humpback Grouper",
+    "Coral Hind",
+    "Porkfish",
+    "Anyperodon Leucogrammicus",
+    "Orange-band Surgeonfish",
+    "Convict Surgeonfish",
+    "Sohal Surgeonfish",
+    "Powder Blue Tang",
+    "Whitecheek Surgeonfish",
+    "Bluecheek Butterflyfish",
+    "Blacktail Butterflyfish",
+    "Raccoon Butterflyfish",
+    "Threadfin Butterflyfish",
+    "Eritrean Butterflyfish",
+    "Pyramid Butterflyfish",
+    "Copperband Butterflyfish",
+    "Giant Clams",
+    "Abalone",
+    "Queen Conch",
+    "Nautilus",
+    "Triton's Trumpet",
+    "Sea Slug",
+    "Dumbo Octopus",
+    "Blue-ringed Octopus",
+    "Moon Jellyfish",
+    "Fried Egg Jellyfish",
+    "Fan Coral",
+    "Elkhorn Coral",
+    "Brain Coral",
+    "Sea Urchin",
+    "Oreaster Reticulatus",
+    "Protoreaster Nodosus",
+    "Sperm Whale",
+    "Humpback Whale",
+    "Seal",
+    "Manatee",
+    "Sea Lion",
+    "Dolphin",
+    "Walrus",
+    "Dugong",
+    "Turtle",
+    "Snake",
+    "Homarus",
+    "Hermit Crab",
+    "Cancer Pagurus",
+    "Swimming Crab",
+    "Spanner Crab",
+    "Penguin",
+    "Sponge",
+    "Plastic Bag",
+    "Plastic Bottle",
+    "Plastic Cup",
+    "Plastic Box",
+    "Glass Bottle",
+    "Shipwreck",
+    "Wrecked Aircraft",
+    "Wrecked Car",
+    "Wrecked Tank",
+    "Ring",
+    "Boots",
+    "Glasses",
+    "Statue",
+    "Amphora",
+    "Anchor",
+    "Ship's Wheel",
+    "Remotely Operated Vehicle (ROV)",
+    "Military Submarines",
+    "Propeller",
+    "Sea Chest Grating",
+    "Submarine Pipeline",
+    "Pipeline's Anode"
+  ],
+  "query_groups": [
+    [
+      {
+        "index": 0,
+        "query": "Diver, scuba diver, a person, a human underwater wearing an air tank, mask and fins"
+      },
+      {
+        "index": 1,
+        "query": "Swimmer, human swimmer, a person, a human moving through water without scuba equipment"
+      },
+      {
+        "index": 2,
+        "query": "Geoduck, geoduck clam, a large bivalve mollusk, a buried shellfish with a long pale fleshy siphon"
+      },
+      {
+        "index": 3,
+        "query": "Linckia Laevigata, blue sea star, a starfish, a bright blue sea star with five long rounded arms"
+      },
+      {
+        "index": 4,
+        "query": "Electric Ray, a cartilaginous fish, a flattened round disc with a thick tail"
+      },
+      {
+        "index": 5,
+        "query": "Great White Shark, white shark, a large shark, a gray torpedo-shaped fish with a white underside and triangular teeth"
+      },
+      {
+        "index": 6,
+        "query": "Whale Shark, a very large shark, a broad flat head and dark body covered in white spots"
+      },
+      {
+        "index": 7,
+        "query": "Hammerhead Shark, hammerhead, a shark, a shark with a wide hammer-shaped head"
+      },
+      {
+        "index": 8,
+        "query": "Thresher Shark, thresher, a shark, a streamlined shark with an extremely long upper tail lobe"
+      },
+      {
+        "index": 9,
+        "query": "Sea Dragon, seadragon, a seahorse relative, a slender fish with leaf-like camouflage appendages"
+      },
+      {
+        "index": 10,
+        "query": "Hippocampus, seahorse, a small marine fish, an upright fish with a horse-shaped head and curled tail"
+      },
+      {
+        "index": 11,
+        "query": "Moray Eel, moray, an eel, a long thick snake-like reef fish with an open toothed mouth"
+      },
+      {
+        "index": 12,
+        "query": "Lionfish, a venomous reef fish, a striped fish with large fan-shaped fins and long spines"
+      },
+      {
+        "index": 13,
+        "query": "Trumpetfish, trumpet fish, an elongated reef fish, a very long narrow body with a tube-shaped snout"
+      },
+      {
+        "index": 14,
+        "query": "Flounder, flatfish, a bottom fish, a flat oval camouflaged body with both eyes on one side"
+      },
+      {
+        "index": 15,
+        "query": "Frogfish, anglerfish, a camouflaged reef fish, a stout lumpy fish with limb-like fins and a fishing lure"
+      },
+      {
+        "index": 16,
+        "query": "Sailfish, a large billfish, a long pointed bill and a huge sail-shaped dorsal fin"
+      },
+      {
+        "index": 17,
+        "query": "Enoplosus Armatus, old wife fish, silver-brown with black vertical bands and tall spiny fins"
+      },
+      {
+        "index": 18,
+        "query": "Pseudanthias Pleurotaenia, squarespot anthias, a pink-orange reef fish with a square patch and forked tail"
+      },
+      {
+        "index": 19,
+        "query": "Atlantic Spadefish, spadefish, a deep-bodied reef fish, a round silver fish with broad black vertical bars"
+      },
+      {
+        "index": 20,
+        "query": "Spotted Drum, spotted drum fish, a reef fish, a black-and-white fish with spots and long flowing dorsal fins"
+      },
+      {
+        "index": 21,
+        "query": "Threespot Angelfish, flagfin angelfish, a marine angelfish, a bright yellow oval fish with blue lips and dark facial marks"
+      },
+      {
+        "index": 22,
+        "query": "Chromis Dimidiata, half-and-half chromis, a small damselfish dark in front and pale behind"
+      },
+      {
+        "index": 23,
+        "query": "Redsea Bannerfish, Red Sea bannerfish, a butterflyfish relative, a black white and yellow fish with a long dorsal streamer"
+      },
+      {
+        "index": 24,
+        "query": "Heniochus Varius, humphead bannerfish, dark-banded with a humped forehead and tall dorsal fin"
+      },
+      {
+        "index": 25,
+        "query": "Maldives Damselfish, Maldives damsel, a small damselfish, a pale silver oval reef fish with yellowish fins"
+      },
+      {
+        "index": 26,
+        "query": "Scissortail Sergeant, a silver damselfish with dark bars and a striped forked tail"
+      },
+      {
+        "index": 27,
+        "query": "Fire Goby, firefish goby, a small dartfish, a slender pale-to-red fish with a tall first dorsal fin"
+      },
+      {
+        "index": 28,
+        "query": "Porcupinefish, porcupine pufferfish, a pufferfish, a round inflatable fish covered with long spines"
+      },
+      {
+        "index": 29,
+        "query": "Yellow Boxfish, a box-shaped reef fish, a bright yellow cube-like body covered in black spots"
+      },
+      {
+        "index": 30,
+        "query": "Blackspotted Puffer, dog-faced pufferfish, a pufferfish, a rounded pale fish with scattered black spots and a blunt face"
+      },
+      {
+        "index": 31,
+        "query": "Blue Parrotfish, a large reef fish, a vivid blue fish with fused beak-like teeth"
+      },
+      {
+        "index": 32,
+        "query": "Pomacentrus Sulfureus, sulphur damsel, a small damselfish, a small compressed yellow reef fish"
+      },
+      {
+        "index": 33,
+        "query": "Lunar Fusilier, a streamlined blue-yellow reef fish with a deeply forked crescent tail"
+      },
+      {
+        "index": 34,
+        "query": "Ocellaris Clownfish, common clownfish, an anemonefish, an orange fish with three white bands edged in black"
+      },
+      {
+        "index": 35,
+        "query": "Cinnamon Clownfish, cinnamon anemonefish, an anemonefish, a reddish-brown fish with one white head band and dark sides"
+      },
+      {
+        "index": 36,
+        "query": "Pink Anemonefish, pink skunk clownfish, an anemonefish, a pink fish with a narrow white stripe along its back"
+      },
+      {
+        "index": 37,
+        "query": "Orange Skunk Clownfish, orange skunk anemonefish, an anemonefish, an orange fish with a single white stripe along its back"
+      },
+      {
+        "index": 38,
+        "query": "Giant Wrasse, humphead Maori wrasse, a huge blue-green fish with thick lips and a bulbous forehead"
+      },
+      {
+        "index": 39,
+        "query": "Blue-spotted Wrasse, blue spotted wrasse, a reef wrasse, an elongated colorful reef fish covered with bright blue spots"
+      },
+      {
+        "index": 40,
+        "query": "Slingjaw Wrasse, sling-jaw wrasse, a reef wrasse, a yellow or brown fish with an extremely protrusible mouth"
+      },
+      {
+        "index": 41,
+        "query": "Red-breasted Wrasse, a black-and-white reef wrasse with a vivid red-orange breast"
+      },
+      {
+        "index": 42,
+        "query": "Peacock Grouper, blue-spotted grouper, a grouper, a brown reef fish densely covered with small bright blue spots"
+      },
+      {
+        "index": 43,
+        "query": "Redmouth Grouper, a grouper, a robust dark reef fish with a reddish mouth interior"
+      },
+      {
+        "index": 44,
+        "query": "Humpback Grouper, panther grouper, a grouper, a pale hump-backed reef fish covered with round dark spots"
+      },
+      {
+        "index": 45,
+        "query": "Coral Hind, coral grouper, a grouper, a red-orange reef fish covered with small blue spots"
+      },
+      {
+        "index": 46,
+        "query": "Porkfish, porkfish grunt, a grunt fish, a yellow fish with two bold black diagonal bands on its head"
+      },
+      {
+        "index": 47,
+        "query": "Anyperodon Leucogrammicus, slender grouper, a grouper, an elongated reef fish with pale horizontal markings"
+      },
+      {
+        "index": 48,
+        "query": "Orange-band Surgeonfish, orange-shoulder tang, a surgeonfish, a gray oval fish with a bright orange patch behind the eye"
+      },
+      {
+        "index": 49,
+        "query": "Convict Surgeonfish, convict tang, a surgeonfish, a pale silver oval fish with narrow black vertical stripes"
+      },
+      {
+        "index": 50,
+        "query": "Sohal Surgeonfish, sohal tang, a surgeonfish, a gray fish with many dark horizontal stripes and orange fin accents"
+      },
+      {
+        "index": 51,
+        "query": "Powder Blue Tang, powder blue surgeonfish, a surgeonfish, a bright blue oval fish with a black face and yellow dorsal fin"
+      },
+      {
+        "index": 52,
+        "query": "Whitecheek Surgeonfish, whitecheek tang, a surgeonfish, a dark oval fish with a small white cheek patch"
+      },
+      {
+        "index": 53,
+        "query": "Bluecheek Butterflyfish, golden butterflyfish, a butterflyfish, a bright yellow disc-shaped fish with a blue-gray cheek patch"
+      },
+      {
+        "index": 54,
+        "query": "Blacktail Butterflyfish, a butterflyfish, a pale yellow disc-shaped fish with a black tail and eye band"
+      },
+      {
+        "index": 55,
+        "query": "Raccoon Butterflyfish, a butterflyfish, a yellow disc-shaped fish with a broad black mask across its eyes"
+      },
+      {
+        "index": 56,
+        "query": "Threadfin Butterflyfish, a butterflyfish, a white and yellow fish with black bands and a long dorsal filament"
+      },
+      {
+        "index": 57,
+        "query": "Eritrean Butterflyfish, crown butterflyfish, a butterflyfish, a white fish with dark chevrons and a red-orange rear body"
+      },
+      {
+        "index": 58,
+        "query": "Pyramid Butterflyfish, a butterflyfish, a white disc-shaped fish with large yellow pyramid-shaped side patches"
+      },
+      {
+        "index": 59,
+        "query": "Copperband Butterflyfish, beaked coralfish, a butterflyfish, a white fish with orange vertical bands and a long narrow snout"
+      },
+      {
+        "index": 60,
+        "query": "Giant Clams, giant clam, a large bivalve mollusk, a heavy ridged shell with a brightly colored wavy mantle"
+      },
+      {
+        "index": 61,
+        "query": "Abalone, ear shell, a marine snail, a flattened oval shell with a row of holes along one edge"
+      },
+      {
+        "index": 62,
+        "query": "Queen Conch, a large sea snail, a large spiral shell with a wide flared pink lip"
+      },
+      {
+        "index": 63,
+        "query": "Nautilus, chambered nautilus, a cephalopod, an animal in a coiled cream shell with brown stripes and many tentacles"
+      },
+      {
+        "index": 64,
+        "query": "Triton's Trumpet, Triton trumpet snail, a large sea snail, a large elongated spiral shell with brown patterned bands"
+      },
+      {
+        "index": 65,
+        "query": "Sea Slug, nudibranch, a soft-bodied marine mollusk, a small colorful shell-less animal with exposed gills and sensory horns"
+      },
+      {
+        "index": 66,
+        "query": "Dumbo Octopus, a deep-sea octopus, a soft octopus with two ear-like fins above its eyes and webbed arms"
+      },
+      {
+        "index": 67,
+        "query": "Blue-ringed Octopus, blue ring octopus, a small venomous octopus, a yellow-brown octopus covered with vivid electric-blue rings"
+      },
+      {
+        "index": 68,
+        "query": "Moon Jellyfish, moon jelly, a jellyfish, a translucent round bell with four visible horseshoe-shaped rings"
+      },
+      {
+        "index": 69,
+        "query": "Fried Egg Jellyfish, egg-yolk jellyfish, a jellyfish, a clear white bell with a raised yellow center resembling a fried egg"
+      },
+      {
+        "index": 70,
+        "query": "Fan Coral, sea fan, a soft coral colony, a broad flat branching coral shaped like a fan"
+      },
+      {
+        "index": 71,
+        "query": "Elkhorn Coral, a stony coral colony, thick branching coral shaped like broad antlers"
+      },
+      {
+        "index": 72,
+        "query": "Brain Coral, a stony coral colony, a rounded coral surface covered in winding brain-like grooves"
+      },
+      {
+        "index": 73,
+        "query": "Sea Urchin, an echinoderm, a round marine animal densely covered in long sharp spines"
+      },
+      {
+        "index": 74,
+        "query": "Oreaster Reticulatus, red cushion sea star, thick and orange-red with five arms and a net-like pattern"
+      },
+      {
+        "index": 75,
+        "query": "Protoreaster Nodosus, chocolate chip sea star, a large starfish, a pale thick five-armed sea star with large dark conical knobs"
+      },
+      {
+        "index": 76,
+        "query": "Sperm Whale, a very large toothed whale, a dark whale with an enormous rectangular head and small lower jaw"
+      },
+      {
+        "index": 77,
+        "query": "Humpback Whale, humpback, a large baleen whale, a dark whale with very long white-edged pectoral fins and a knobby head"
+      },
+      {
+        "index": 78,
+        "query": "Seal, true seal, a marine mammal, a streamlined animal with a round head and short flippers"
+      },
+      {
+        "index": 79,
+        "query": "Manatee, sea cow, a large aquatic mammal, a gray barrel-shaped animal with front flippers and a rounded paddle tail"
+      },
+      {
+        "index": 80,
+        "query": "Sea Lion, a marine mammal, a sleek animal with visible ear flaps and long front flippers"
+      },
+      {
+        "index": 81,
+        "query": "Dolphin, a toothed marine mammal, a streamlined gray animal with a beak-like snout and curved dorsal fin"
+      },
+      {
+        "index": 82,
+        "query": "Walrus, a large marine mammal, a bulky brown animal with two long tusks and whiskers"
+      },
+      {
+        "index": 83,
+        "query": "Dugong, dugong sea cow, a large aquatic mammal, a gray rounded animal with front flippers and a whale-like fluked tail"
+      },
+      {
+        "index": 84,
+        "query": "Turtle, sea turtle, a marine reptile, an animal with a hard oval shell and large swimming flippers"
+      },
+      {
+        "index": 85,
+        "query": "Snake, sea snake, a marine reptile, a long limbless scaled animal with a narrow paddle-shaped tail"
+      },
+      {
+        "index": 86,
+        "query": "Homarus, clawed lobster, a large marine crustacean, a hard-shelled lobster with two massive claws and long antennae"
+      },
+      {
+        "index": 87,
+        "query": "Hermit Crab, a small crustacean, a crab carrying a borrowed spiral snail shell"
+      },
+      {
+        "index": 88,
+        "query": "Cancer Pagurus, edible brown crab, a large marine crab, a broad reddish-brown oval shell with heavy claws tipped in black"
+      },
+      {
+        "index": 89,
+        "query": "Swimming Crab, paddle crab, a marine crab, a flattened crab with the rear pair of legs shaped like swimming paddles"
+      },
+      {
+        "index": 90,
+        "query": "Spanner Crab, red frog crab, a marine crab, a flat bright red-orange crab with long outward-spreading legs"
+      },
+      {
+        "index": 91,
+        "query": "Penguin, a flightless seabird, a black-and-white upright bird with flipper-like wings"
+      },
+      {
+        "index": 92,
+        "query": "Sponge, sea sponge, a sessile marine animal, a porous irregular or tube-shaped body attached to the seafloor"
+      },
+      {
+        "index": 93,
+        "query": "Plastic Bag, discarded plastic bag, an underwater plastic debris, a thin translucent flexible bag floating or lying underwater"
+      },
+      {
+        "index": 94,
+        "query": "Plastic Bottle, discarded plastic bottle, an underwater plastic debris, a transparent or colored cylindrical bottle with a narrow neck"
+      },
+      {
+        "index": 95,
+        "query": "Plastic Cup, discarded plastic cup, an underwater plastic debris, a lightweight open drinking cup floating or lying underwater"
+      },
+      {
+        "index": 96,
+        "query": "Plastic Box, plastic container, an underwater plastic debris, a rigid rectangular box or food container underwater"
+      },
+      {
+        "index": 97,
+        "query": "Glass Bottle, discarded glass bottle, an underwater glass debris, a rigid transparent bottle with a narrow neck"
+      },
+      {
+        "index": 98,
+        "query": "Shipwreck, sunken ship, an underwater wreck, a large corroded vessel hull resting on the seafloor"
+      },
+      {
+        "index": 99,
+        "query": "Wrecked Aircraft, sunken airplane wreck, an underwater wreck, a damaged aircraft fuselage with wings on the seafloor"
+      },
+      {
+        "index": 100,
+        "query": "Wrecked Car, sunken car wreck, an underwater vehicle wreck, a corroded automobile body resting underwater"
+      },
+      {
+        "index": 101,
+        "query": "Wrecked Tank, sunken military tank, an underwater vehicle wreck, a corroded armored vehicle with tracks and a gun turret"
+      },
+      {
+        "index": 102,
+        "query": "Ring, metal finger ring, a small circular object, a small metallic loop lying underwater"
+      },
+      {
+        "index": 103,
+        "query": "Boots, discarded boots, a footwear debris, a pair or single heavy shoe lying underwater"
+      },
+      {
+        "index": 104,
+        "query": "Glasses, eyeglasses, a personal object, two transparent lenses held in a frame with folding arms"
+      },
+      {
+        "index": 105,
+        "query": "Statue, underwater statue, a sculpture, a carved human or animal figure standing on the seafloor"
+      },
+      {
+        "index": 106,
+        "query": "Amphora, ancient two-handled jar, a ceramic vessel, a tall pottery jar with a narrow neck and two curved handles"
+      },
+      {
+        "index": 107,
+        "query": "Anchor, ship anchor, a heavy marine equipment, a metal shank with two curved flukes resting on the seafloor"
+      },
+      {
+        "index": 108,
+        "query": "Ship's Wheel, ship steering wheel, a nautical equipment, a circular wheel with multiple radial wooden or metal handles"
+      },
+      {
+        "index": 109,
+        "query": "Remotely Operated Vehicle (ROV), underwater robot, a tethered submersible vehicle, a boxy machine with cameras, lights and robotic thrusters"
+      },
+      {
+        "index": 110,
+        "query": "Military Submarines, naval submarine, a large underwater vessel, a long enclosed hull with a conning tower and control fins"
+      },
+      {
+        "index": 111,
+        "query": "Propeller, ship propeller, a marine propulsion equipment, several broad metal blades radiating from a central hub"
+      },
+      {
+        "index": 112,
+        "query": "Sea Chest Grating, ship seawater intake grille, an underwater hull fitting, a rectangular metal grid covering an opening in a ship hull"
+      },
+      {
+        "index": 113,
+        "query": "Submarine Pipeline, underwater pipeline, a seafloor infrastructure, a long cylindrical pipe running across the seabed"
+      },
+      {
+        "index": 114,
+        "query": "Pipeline's Anode, pipeline sacrificial anode, an underwater corrosion protector, a metal block or collar attached around a seafloor pipeline"
+      }
+    ]
+  ],
+  "anchors": [
+    [
+      "this is a photo of diver.",
+      "this is an underwater photo of scuba diver.",
+      "this is a photo of scuba diver, a human underwater wearing an air tank, mask and fins."
+    ],
+    [
+      "this is a photo of swimmer.",
+      "this is an underwater photo of human swimmer.",
+      "this is a photo of human swimmer, a human moving through water without scuba equipment."
+    ],
+    [
+      "this is a photo of geoduck.",
+      "this is an underwater photo of geoduck clam.",
+      "this is a photo of geoduck clam, a buried shellfish with a long pale fleshy siphon."
+    ],
+    [
+      "this is a photo of linckia laevigata.",
+      "this is an underwater photo of blue sea star.",
+      "this is a photo of blue sea star, a bright blue sea star with five long rounded arms."
+    ],
+    [
+      "this is a photo of electric ray.",
+      "this is an underwater photo of electric ray.",
+      "this is a photo of electric ray, a flattened round disc with a thick tail."
+    ],
+    [
+      "this is a photo of great white shark.",
+      "this is an underwater photo of white shark.",
+      "this is a photo of white shark, a gray torpedo-shaped fish with a white underside and triangular teeth."
+    ],
+    [
+      "this is a photo of whale shark.",
+      "this is an underwater photo of whale shark.",
+      "this is a photo of whale shark, a broad flat head and dark body covered in white spots."
+    ],
+    [
+      "this is a photo of hammerhead shark.",
+      "this is an underwater photo of hammerhead.",
+      "this is a photo of hammerhead, a shark with a wide hammer-shaped head."
+    ],
+    [
+      "this is a photo of thresher shark.",
+      "this is an underwater photo of thresher.",
+      "this is a photo of thresher, a streamlined shark with an extremely long upper tail lobe."
+    ],
+    [
+      "this is a photo of sea dragon.",
+      "this is an underwater photo of seadragon.",
+      "this is a photo of seadragon, a slender fish with leaf-like camouflage appendages."
+    ],
+    [
+      "this is a photo of hippocampus.",
+      "this is an underwater photo of seahorse.",
+      "this is a photo of seahorse, an upright fish with a horse-shaped head and curled tail."
+    ],
+    [
+      "this is a photo of moray eel.",
+      "this is an underwater photo of moray.",
+      "this is a photo of moray, a long thick snake-like reef fish with an open toothed mouth."
+    ],
+    [
+      "this is a photo of lionfish.",
+      "this is an underwater photo of lionfish.",
+      "this is a photo of lionfish, a striped fish with large fan-shaped fins and long spines."
+    ],
+    [
+      "this is a photo of trumpetfish.",
+      "this is an underwater photo of trumpet fish.",
+      "this is a photo of trumpet fish, a very long narrow body with a tube-shaped snout."
+    ],
+    [
+      "this is a photo of flounder.",
+      "this is an underwater photo of flatfish.",
+      "this is a photo of flatfish, a flat oval camouflaged body with both eyes on one side."
+    ],
+    [
+      "this is a photo of frogfish.",
+      "this is an underwater photo of anglerfish.",
+      "this is a photo of anglerfish, a stout lumpy fish with limb-like fins and a fishing lure."
+    ],
+    [
+      "this is a photo of sailfish.",
+      "this is an underwater photo of sailfish.",
+      "this is a photo of sailfish, a long pointed bill and a huge sail-shaped dorsal fin."
+    ],
+    [
+      "this is a photo of enoplosus armatus.",
+      "this is an underwater photo of old wife fish.",
+      "this is a photo of old wife fish, a silver-brown fish with black vertical bands and tall spiny fins."
+    ],
+    [
+      "this is a photo of pseudanthias pleurotaenia.",
+      "this is an underwater photo of squarespot anthias.",
+      "this is a photo of squarespot anthias, a pink-orange fish with a pale square patch and forked tail."
+    ],
+    [
+      "this is a photo of atlantic spadefish.",
+      "this is an underwater photo of spadefish.",
+      "this is a photo of spadefish, a round silver fish with broad black vertical bars."
+    ],
+    [
+      "this is a photo of spotted drum.",
+      "this is an underwater photo of spotted drum fish.",
+      "this is a photo of spotted drum fish, a black-and-white fish with spots and long flowing dorsal fins."
+    ],
+    [
+      "this is a photo of threespot angelfish.",
+      "this is an underwater photo of flagfin angelfish.",
+      "this is a photo of flagfin angelfish, a bright yellow oval fish with blue lips and dark facial marks."
+    ],
+    [
+      "this is a photo of chromis dimidiata.",
+      "this is an underwater photo of half-and-half chromis.",
+      "this is a photo of half-and-half chromis, a small fish with a dark front half and pale rear half."
+    ],
+    [
+      "this is a photo of redsea bannerfish.",
+      "this is an underwater photo of red sea bannerfish.",
+      "this is a photo of red sea bannerfish, a black white and yellow fish with a long dorsal streamer."
+    ],
+    [
+      "this is a photo of heniochus varius.",
+      "this is an underwater photo of humphead bannerfish.",
+      "this is a photo of humphead bannerfish, a dark banded fish with a humped forehead and tall angular dorsal fin."
+    ],
+    [
+      "this is a photo of maldives damselfish.",
+      "this is an underwater photo of maldives damsel.",
+      "this is a photo of maldives damsel, a pale silver oval reef fish with yellowish fins."
+    ],
+    [
+      "this is a photo of scissortail sergeant.",
+      "this is an underwater photo of scissortail sergeant major.",
+      "this is a photo of scissortail sergeant major, a silver reef fish with dark vertical bars and a striped forked tail."
+    ],
+    [
+      "this is a photo of fire goby.",
+      "this is an underwater photo of firefish goby.",
+      "this is a photo of firefish goby, a slender pale-to-red fish with a tall first dorsal fin."
+    ],
+    [
+      "this is a photo of porcupinefish.",
+      "this is an underwater photo of porcupine pufferfish.",
+      "this is a photo of porcupine pufferfish, a round inflatable fish covered with long spines."
+    ],
+    [
+      "this is a photo of yellow boxfish.",
+      "this is an underwater photo of yellow boxfish.",
+      "this is a photo of yellow boxfish, a bright yellow cube-like body covered in black spots."
+    ],
+    [
+      "this is a photo of blackspotted puffer.",
+      "this is an underwater photo of dog-faced pufferfish.",
+      "this is a photo of dog-faced pufferfish, a rounded pale fish with scattered black spots and a blunt face."
+    ],
+    [
+      "this is a photo of blue parrotfish.",
+      "this is an underwater photo of blue parrotfish.",
+      "this is a photo of blue parrotfish, a vivid blue fish with fused beak-like teeth."
+    ],
+    [
+      "this is a photo of pomacentrus sulfureus.",
+      "this is an underwater photo of sulphur damsel.",
+      "this is a photo of sulphur damsel, a small compressed yellow reef fish."
+    ],
+    [
+      "this is a photo of lunar fusilier.",
+      "this is an underwater photo of lunar-tail fusilier.",
+      "this is a photo of lunar-tail fusilier, a streamlined blue and yellow fish with a deeply forked crescent tail."
+    ],
+    [
+      "this is a photo of ocellaris clownfish.",
+      "this is an underwater photo of common clownfish.",
+      "this is a photo of common clownfish, an orange fish with three white bands edged in black."
+    ],
+    [
+      "this is a photo of cinnamon clownfish.",
+      "this is an underwater photo of cinnamon anemonefish.",
+      "this is a photo of cinnamon anemonefish, a reddish-brown fish with one white head band and dark sides."
+    ],
+    [
+      "this is a photo of pink anemonefish.",
+      "this is an underwater photo of pink skunk clownfish.",
+      "this is a photo of pink skunk clownfish, a pink fish with a narrow white stripe along its back."
+    ],
+    [
+      "this is a photo of orange skunk clownfish.",
+      "this is an underwater photo of orange skunk anemonefish.",
+      "this is a photo of orange skunk anemonefish, an orange fish with a single white stripe along its back."
+    ],
+    [
+      "this is a photo of giant wrasse.",
+      "this is an underwater photo of humphead maori wrasse.",
+      "this is a photo of humphead maori wrasse, a blue-green wrasse with thick lips and a bulbous forehead."
+    ],
+    [
+      "this is a photo of blue-spotted wrasse.",
+      "this is an underwater photo of blue spotted wrasse.",
+      "this is a photo of blue spotted wrasse, an elongated colorful reef fish covered with bright blue spots."
+    ],
+    [
+      "this is a photo of slingjaw wrasse.",
+      "this is an underwater photo of sling-jaw wrasse.",
+      "this is a photo of sling-jaw wrasse, a yellow or brown fish with an extremely protrusible mouth."
+    ],
+    [
+      "this is a photo of red-breasted wrasse.",
+      "this is an underwater photo of redbreast maori wrasse.",
+      "this is a photo of redbreast maori wrasse, a black-and-white fish with a vivid red-orange breast."
+    ],
+    [
+      "this is a photo of peacock grouper.",
+      "this is an underwater photo of blue-spotted grouper.",
+      "this is a photo of blue-spotted grouper, a brown reef fish densely covered with small bright blue spots."
+    ],
+    [
+      "this is a photo of redmouth grouper.",
+      "this is an underwater photo of redmouth grouper.",
+      "this is a photo of redmouth grouper, a robust dark reef fish with a reddish mouth interior."
+    ],
+    [
+      "this is a photo of humpback grouper.",
+      "this is an underwater photo of panther grouper.",
+      "this is a photo of panther grouper, a pale hump-backed reef fish covered with round dark spots."
+    ],
+    [
+      "this is a photo of coral hind.",
+      "this is an underwater photo of coral grouper.",
+      "this is a photo of coral grouper, a red-orange reef fish covered with small blue spots."
+    ],
+    [
+      "this is a photo of porkfish.",
+      "this is an underwater photo of porkfish grunt.",
+      "this is a photo of porkfish grunt, a yellow fish with two bold black diagonal bands on its head."
+    ],
+    [
+      "this is a photo of anyperodon leucogrammicus.",
+      "this is an underwater photo of slender grouper.",
+      "this is a photo of slender grouper, an elongated reef fish with pale horizontal markings."
+    ],
+    [
+      "this is a photo of orange-band surgeonfish.",
+      "this is an underwater photo of orange-shoulder tang.",
+      "this is a photo of orange-shoulder tang, a gray oval fish with a bright orange patch behind the eye."
+    ],
+    [
+      "this is a photo of convict surgeonfish.",
+      "this is an underwater photo of convict tang.",
+      "this is a photo of convict tang, a pale silver oval fish with narrow black vertical stripes."
+    ],
+    [
+      "this is a photo of sohal surgeonfish.",
+      "this is an underwater photo of sohal tang.",
+      "this is a photo of sohal tang, a gray fish with many dark horizontal stripes and orange fin accents."
+    ],
+    [
+      "this is a photo of powder blue tang.",
+      "this is an underwater photo of powder blue surgeonfish.",
+      "this is a photo of powder blue surgeonfish, a bright blue oval fish with a black face and yellow dorsal fin."
+    ],
+    [
+      "this is a photo of whitecheek surgeonfish.",
+      "this is an underwater photo of whitecheek tang.",
+      "this is a photo of whitecheek tang, a dark oval fish with a small white cheek patch."
+    ],
+    [
+      "this is a photo of bluecheek butterflyfish.",
+      "this is an underwater photo of golden butterflyfish.",
+      "this is a photo of golden butterflyfish, a bright yellow disc-shaped fish with a blue-gray cheek patch."
+    ],
+    [
+      "this is a photo of blacktail butterflyfish.",
+      "this is an underwater photo of blacktail butterflyfish.",
+      "this is a photo of blacktail butterflyfish, a pale yellow disc-shaped fish with a black tail and eye band."
+    ],
+    [
+      "this is a photo of raccoon butterflyfish.",
+      "this is an underwater photo of raccoon butterflyfish.",
+      "this is a photo of raccoon butterflyfish, a yellow disc-shaped fish with a broad black mask across its eyes."
+    ],
+    [
+      "this is a photo of threadfin butterflyfish.",
+      "this is an underwater photo of threadfin butterflyfish.",
+      "this is a photo of threadfin butterflyfish, a white and yellow fish with black bands and a long dorsal filament."
+    ],
+    [
+      "this is a photo of eritrean butterflyfish.",
+      "this is an underwater photo of crown butterflyfish.",
+      "this is a photo of crown butterflyfish, a white fish with dark chevrons and a red-orange rear body."
+    ],
+    [
+      "this is a photo of pyramid butterflyfish.",
+      "this is an underwater photo of pyramid butterflyfish.",
+      "this is a photo of pyramid butterflyfish, a white disc-shaped fish with large yellow pyramid-shaped side patches."
+    ],
+    [
+      "this is a photo of copperband butterflyfish.",
+      "this is an underwater photo of beaked coralfish.",
+      "this is a photo of beaked coralfish, a white fish with orange vertical bands and a long narrow snout."
+    ],
+    [
+      "this is a photo of giant clams.",
+      "this is an underwater photo of giant clam.",
+      "this is a photo of giant clam, a heavy ridged shell with a brightly colored wavy mantle."
+    ],
+    [
+      "this is a photo of abalone.",
+      "this is an underwater photo of ear shell.",
+      "this is a photo of ear shell, a flattened oval shell with a row of holes along one edge."
+    ],
+    [
+      "this is a photo of queen conch.",
+      "this is an underwater photo of queen conch.",
+      "this is a photo of queen conch, a large spiral shell with a wide flared pink lip."
+    ],
+    [
+      "this is a photo of nautilus.",
+      "this is an underwater photo of chambered nautilus.",
+      "this is a photo of chambered nautilus, an animal in a coiled cream shell with brown stripes and many tentacles."
+    ],
+    [
+      "this is a photo of triton's trumpet.",
+      "this is an underwater photo of triton trumpet snail.",
+      "this is a photo of triton trumpet snail, a large elongated spiral shell with brown patterned bands."
+    ],
+    [
+      "this is a photo of sea slug.",
+      "this is an underwater photo of nudibranch.",
+      "this is a photo of nudibranch, a small colorful shell-less animal with exposed gills and sensory horns."
+    ],
+    [
+      "this is a photo of dumbo octopus.",
+      "this is an underwater photo of dumbo octopus.",
+      "this is a photo of dumbo octopus, a soft octopus with two ear-like fins above its eyes and webbed arms."
+    ],
+    [
+      "this is a photo of blue-ringed octopus.",
+      "this is an underwater photo of blue ring octopus.",
+      "this is a photo of blue ring octopus, a yellow-brown octopus covered with vivid electric-blue rings."
+    ],
+    [
+      "this is a photo of moon jellyfish.",
+      "this is an underwater photo of moon jelly.",
+      "this is a photo of moon jelly, a translucent round bell with four visible horseshoe-shaped rings."
+    ],
+    [
+      "this is a photo of fried egg jellyfish.",
+      "this is an underwater photo of egg-yolk jellyfish.",
+      "this is a photo of egg-yolk jellyfish, a clear white bell with a raised yellow center resembling a fried egg."
+    ],
+    [
+      "this is a photo of fan coral.",
+      "this is an underwater photo of sea fan.",
+      "this is a photo of sea fan, a broad flat branching coral shaped like a fan."
+    ],
+    [
+      "this is a photo of elkhorn coral.",
+      "this is an underwater photo of elkhorn coral.",
+      "this is a photo of elkhorn coral, thick branching coral shaped like broad antlers."
+    ],
+    [
+      "this is a photo of brain coral.",
+      "this is an underwater photo of brain coral.",
+      "this is a photo of brain coral, a rounded coral surface covered in winding brain-like grooves."
+    ],
+    [
+      "this is a photo of sea urchin.",
+      "this is an underwater photo of sea urchin.",
+      "this is a photo of sea urchin, a round marine animal densely covered in long sharp spines."
+    ],
+    [
+      "this is a photo of oreaster reticulatus.",
+      "this is an underwater photo of red cushion sea star.",
+      "this is a photo of red cushion sea star, a thick orange-red five-armed sea star with a raised net-like pattern."
+    ],
+    [
+      "this is a photo of protoreaster nodosus.",
+      "this is an underwater photo of chocolate chip sea star.",
+      "this is a photo of chocolate chip sea star, a pale thick five-armed sea star with large dark conical knobs."
+    ],
+    [
+      "this is a photo of sperm whale.",
+      "this is an underwater photo of sperm whale.",
+      "this is a photo of sperm whale, a dark whale with an enormous rectangular head and small lower jaw."
+    ],
+    [
+      "this is a photo of humpback whale.",
+      "this is an underwater photo of humpback.",
+      "this is a photo of humpback, a dark whale with very long white-edged pectoral fins and a knobby head."
+    ],
+    [
+      "this is a photo of seal.",
+      "this is an underwater photo of true seal.",
+      "this is a photo of true seal, a streamlined animal with a round head and short flippers."
+    ],
+    [
+      "this is a photo of manatee.",
+      "this is an underwater photo of sea cow.",
+      "this is a photo of sea cow, a gray barrel-shaped animal with front flippers and a rounded paddle tail."
+    ],
+    [
+      "this is a photo of sea lion.",
+      "this is an underwater photo of sea lion.",
+      "this is a photo of sea lion, a sleek animal with visible ear flaps and long front flippers."
+    ],
+    [
+      "this is a photo of dolphin.",
+      "this is an underwater photo of dolphin.",
+      "this is a photo of dolphin, a streamlined gray animal with a beak-like snout and curved dorsal fin."
+    ],
+    [
+      "this is a photo of walrus.",
+      "this is an underwater photo of walrus.",
+      "this is a photo of walrus, a bulky brown animal with two long tusks and whiskers."
+    ],
+    [
+      "this is a photo of dugong.",
+      "this is an underwater photo of dugong sea cow.",
+      "this is a photo of dugong sea cow, a gray rounded animal with front flippers and a whale-like fluked tail."
+    ],
+    [
+      "this is a photo of turtle.",
+      "this is an underwater photo of sea turtle.",
+      "this is a photo of sea turtle, an animal with a hard oval shell and large swimming flippers."
+    ],
+    [
+      "this is a photo of snake.",
+      "this is an underwater photo of sea snake.",
+      "this is a photo of sea snake, a long limbless scaled animal with a narrow paddle-shaped tail."
+    ],
+    [
+      "this is a photo of homarus.",
+      "this is an underwater photo of clawed lobster.",
+      "this is a photo of clawed lobster, a hard-shelled lobster with two massive claws and long antennae."
+    ],
+    [
+      "this is a photo of hermit crab.",
+      "this is an underwater photo of hermit crab.",
+      "this is a photo of hermit crab, a crab carrying a borrowed spiral snail shell."
+    ],
+    [
+      "this is a photo of cancer pagurus.",
+      "this is an underwater photo of edible brown crab.",
+      "this is a photo of edible brown crab, a broad reddish-brown oval shell with heavy claws tipped in black."
+    ],
+    [
+      "this is a photo of swimming crab.",
+      "this is an underwater photo of paddle crab.",
+      "this is a photo of paddle crab, a flattened crab with the rear pair of legs shaped like swimming paddles."
+    ],
+    [
+      "this is a photo of spanner crab.",
+      "this is an underwater photo of red frog crab.",
+      "this is a photo of red frog crab, a flat bright red-orange crab with long outward-spreading legs."
+    ],
+    [
+      "this is a photo of penguin.",
+      "this is an underwater photo of penguin.",
+      "this is a photo of penguin, a black-and-white upright bird with flipper-like wings."
+    ],
+    [
+      "this is a photo of sponge.",
+      "this is an underwater photo of sea sponge.",
+      "this is a photo of sea sponge, a porous irregular or tube-shaped body attached to the seafloor."
+    ],
+    [
+      "this is a photo of plastic bag.",
+      "this is an underwater photo of discarded plastic bag.",
+      "this is a photo of discarded plastic bag, a thin translucent flexible bag floating or lying underwater."
+    ],
+    [
+      "this is a photo of plastic bottle.",
+      "this is an underwater photo of discarded plastic bottle.",
+      "this is a photo of discarded plastic bottle, a transparent or colored cylindrical bottle with a narrow neck."
+    ],
+    [
+      "this is a photo of plastic cup.",
+      "this is an underwater photo of discarded plastic cup.",
+      "this is a photo of discarded plastic cup, a lightweight open drinking cup floating or lying underwater."
+    ],
+    [
+      "this is a photo of plastic box.",
+      "this is an underwater photo of plastic container.",
+      "this is a photo of plastic container, a rigid rectangular box or food container underwater."
+    ],
+    [
+      "this is a photo of glass bottle.",
+      "this is an underwater photo of discarded glass bottle.",
+      "this is a photo of discarded glass bottle, a rigid transparent bottle with a narrow neck."
+    ],
+    [
+      "this is a photo of shipwreck.",
+      "this is an underwater photo of sunken ship.",
+      "this is a photo of sunken ship, a large corroded vessel hull resting on the seafloor."
+    ],
+    [
+      "this is a photo of wrecked aircraft.",
+      "this is an underwater photo of sunken airplane wreck.",
+      "this is a photo of sunken airplane wreck, a damaged aircraft fuselage with wings on the seafloor."
+    ],
+    [
+      "this is a photo of wrecked car.",
+      "this is an underwater photo of sunken car wreck.",
+      "this is a photo of sunken car wreck, a corroded automobile body resting underwater."
+    ],
+    [
+      "this is a photo of wrecked tank.",
+      "this is an underwater photo of sunken military tank.",
+      "this is a photo of sunken military tank, a corroded armored vehicle with tracks and a gun turret."
+    ],
+    [
+      "this is a photo of ring.",
+      "this is an underwater photo of metal finger ring.",
+      "this is a photo of metal finger ring, a small metallic loop lying underwater."
+    ],
+    [
+      "this is a photo of boots.",
+      "this is an underwater photo of discarded boots.",
+      "this is a photo of discarded boots, a pair or single heavy shoe lying underwater."
+    ],
+    [
+      "this is a photo of glasses.",
+      "this is an underwater photo of eyeglasses.",
+      "this is a photo of eyeglasses, two transparent lenses held in a frame with folding arms."
+    ],
+    [
+      "this is a photo of statue.",
+      "this is an underwater photo of underwater statue.",
+      "this is a photo of underwater statue, a carved human or animal figure standing on the seafloor."
+    ],
+    [
+      "this is a photo of amphora.",
+      "this is an underwater photo of ancient two-handled jar.",
+      "this is a photo of ancient two-handled jar, a tall pottery jar with a narrow neck and two curved handles."
+    ],
+    [
+      "this is a photo of anchor.",
+      "this is an underwater photo of ship anchor.",
+      "this is a photo of ship anchor, a metal shank with two curved flukes resting on the seafloor."
+    ],
+    [
+      "this is a photo of ship's wheel.",
+      "this is an underwater photo of ship steering wheel.",
+      "this is a photo of ship steering wheel, a circular wheel with multiple radial wooden or metal handles."
+    ],
+    [
+      "this is a photo of remotely operated vehicle (rov).",
+      "this is an underwater photo of underwater robot.",
+      "this is a photo of underwater robot, a boxy machine with cameras, lights and robotic thrusters."
+    ],
+    [
+      "this is a photo of military submarines.",
+      "this is an underwater photo of naval submarine.",
+      "this is a photo of naval submarine, a long enclosed hull with a conning tower and control fins."
+    ],
+    [
+      "this is a photo of propeller.",
+      "this is an underwater photo of ship propeller.",
+      "this is a photo of ship propeller, several broad metal blades radiating from a central hub."
+    ],
+    [
+      "this is a photo of sea chest grating.",
+      "this is an underwater photo of ship seawater intake grille.",
+      "this is a photo of ship seawater intake grille, a rectangular metal grid covering an opening in a ship hull."
+    ],
+    [
+      "this is a photo of submarine pipeline.",
+      "this is an underwater photo of underwater pipeline.",
+      "this is a photo of underwater pipeline, a long cylindrical pipe running across the seabed."
+    ],
+    [
+      "this is a photo of pipeline's anode.",
+      "this is an underwater photo of pipeline sacrificial anode.",
+      "this is a photo of pipeline sacrificial anode, a metal block or collar attached around a seafloor pipeline."
+    ]
+  ]
+}

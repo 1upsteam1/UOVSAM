@@ -1,0 +1,598 @@
+{
+  "names": [
+    "AngelFish",
+    "BatFish",
+    "Butterflyfish",
+    "ClownFish",
+    "Conch",
+    "Crab",
+    "CrocodileFish",
+    "CuttleFish",
+    "Dolphin",
+    "ElectricRay",
+    "Fish",
+    "Flounder",
+    "FrogFish",
+    "GhostPipeFish",
+    "Grouper",
+    "JellyFish",
+    "LeafySeaDragon",
+    "LionFish",
+    "MantaRay",
+    "MorayEel",
+    "Octopus",
+    "Pagurian",
+    "PipeFish",
+    "Piranha",
+    "RatFish",
+    "ScorpionFish",
+    "SeaCucumber",
+    "SeaHorse",
+    "Seal",
+    "Shark",
+    "Shrimp",
+    "Slug",
+    "StarFish",
+    "Stingaree",
+    "SurgeonFish",
+    "TriggerFish",
+    "Turtle"
+  ],
+  "query_groups": [
+    [
+      {
+        "index": 0,
+        "query": "AngelFish"
+      },
+      {
+        "index": 1,
+        "query": "BatFish"
+      },
+      {
+        "index": 2,
+        "query": "Butterflyfish"
+      },
+      {
+        "index": 3,
+        "query": "ClownFish"
+      },
+      {
+        "index": 4,
+        "query": "Conch"
+      },
+      {
+        "index": 5,
+        "query": "Crab"
+      },
+      {
+        "index": 6,
+        "query": "CrocodileFish"
+      },
+      {
+        "index": 7,
+        "query": "CuttleFish"
+      },
+      {
+        "index": 8,
+        "query": "Dolphin"
+      },
+      {
+        "index": 9,
+        "query": "ElectricRay"
+      },
+      {
+        "index": 10,
+        "query": "Fish"
+      },
+      {
+        "index": 11,
+        "query": "Flounder"
+      },
+      {
+        "index": 12,
+        "query": "FrogFish"
+      },
+      {
+        "index": 13,
+        "query": "GhostPipeFish"
+      },
+      {
+        "index": 14,
+        "query": "Grouper"
+      },
+      {
+        "index": 15,
+        "query": "JellyFish"
+      },
+      {
+        "index": 16,
+        "query": "LeafySeaDragon"
+      },
+      {
+        "index": 17,
+        "query": "LionFish"
+      },
+      {
+        "index": 18,
+        "query": "MantaRay"
+      },
+      {
+        "index": 19,
+        "query": "MorayEel"
+      },
+      {
+        "index": 20,
+        "query": "Octopus"
+      },
+      {
+        "index": 21,
+        "query": "Pagurian"
+      },
+      {
+        "index": 22,
+        "query": "PipeFish"
+      },
+      {
+        "index": 23,
+        "query": "Piranha"
+      },
+      {
+        "index": 24,
+        "query": "RatFish"
+      },
+      {
+        "index": 25,
+        "query": "ScorpionFish"
+      },
+      {
+        "index": 26,
+        "query": "SeaCucumber"
+      },
+      {
+        "index": 27,
+        "query": "SeaHorse"
+      },
+      {
+        "index": 28,
+        "query": "Seal"
+      },
+      {
+        "index": 29,
+        "query": "Shark"
+      },
+      {
+        "index": 30,
+        "query": "Shrimp"
+      },
+      {
+        "index": 31,
+        "query": "Slug"
+      },
+      {
+        "index": 32,
+        "query": "StarFish"
+      },
+      {
+        "index": 33,
+        "query": "Stingaree"
+      },
+      {
+        "index": 34,
+        "query": "SurgeonFish"
+      },
+      {
+        "index": 35,
+        "query": "TriggerFish"
+      },
+      {
+        "index": 36,
+        "query": "Turtle"
+      }
+    ],
+    [
+      {
+        "index": 0,
+        "query": "angelfish"
+      },
+      {
+        "index": 1,
+        "query": "batfish"
+      },
+      {
+        "index": 2,
+        "query": "butterflyfish"
+      },
+      {
+        "index": 3,
+        "query": "clownfish"
+      },
+      {
+        "index": 4,
+        "query": "conch"
+      },
+      {
+        "index": 4,
+        "query": "conch sea snail"
+      },
+      {
+        "index": 5,
+        "query": "crab"
+      },
+      {
+        "index": 6,
+        "query": "crocodilefish"
+      },
+      {
+        "index": 6,
+        "query": "crocodile fish"
+      },
+      {
+        "index": 7,
+        "query": "cuttlefish"
+      },
+      {
+        "index": 8,
+        "query": "dolphin"
+      },
+      {
+        "index": 9,
+        "query": "electricray"
+      },
+      {
+        "index": 9,
+        "query": "electric ray"
+      },
+      {
+        "index": 10,
+        "query": "fish"
+      },
+      {
+        "index": 11,
+        "query": "flounder"
+      },
+      {
+        "index": 11,
+        "query": "flatfish"
+      },
+      {
+        "index": 12,
+        "query": "frogfish"
+      },
+      {
+        "index": 12,
+        "query": "anglerfish"
+      },
+      {
+        "index": 13,
+        "query": "ghostpipefish"
+      },
+      {
+        "index": 13,
+        "query": "ghost pipefish"
+      },
+      {
+        "index": 14,
+        "query": "grouper"
+      },
+      {
+        "index": 14,
+        "query": "grouper fish"
+      },
+      {
+        "index": 15,
+        "query": "jellyfish"
+      },
+      {
+        "index": 16,
+        "query": "leafyseadragon"
+      },
+      {
+        "index": 16,
+        "query": "leafy seadragon"
+      },
+      {
+        "index": 17,
+        "query": "lionfish"
+      },
+      {
+        "index": 18,
+        "query": "mantaray"
+      },
+      {
+        "index": 18,
+        "query": "manta"
+      },
+      {
+        "index": 19,
+        "query": "morayeel"
+      },
+      {
+        "index": 19,
+        "query": "moray"
+      },
+      {
+        "index": 20,
+        "query": "octopus"
+      },
+      {
+        "index": 21,
+        "query": "pagurian"
+      },
+      {
+        "index": 21,
+        "query": "hermit crab"
+      },
+      {
+        "index": 22,
+        "query": "pipefish"
+      },
+      {
+        "index": 23,
+        "query": "piranha"
+      },
+      {
+        "index": 24,
+        "query": "ratfish"
+      },
+      {
+        "index": 25,
+        "query": "scorpionfish"
+      },
+      {
+        "index": 26,
+        "query": "seacucumber"
+      },
+      {
+        "index": 26,
+        "query": "sea cucumber"
+      },
+      {
+        "index": 27,
+        "query": "seahorse"
+      },
+      {
+        "index": 28,
+        "query": "seal"
+      },
+      {
+        "index": 28,
+        "query": "true seal"
+      },
+      {
+        "index": 29,
+        "query": "shark"
+      },
+      {
+        "index": 30,
+        "query": "shrimp"
+      },
+      {
+        "index": 31,
+        "query": "slug"
+      },
+      {
+        "index": 31,
+        "query": "sea slug"
+      },
+      {
+        "index": 32,
+        "query": "starfish"
+      },
+      {
+        "index": 32,
+        "query": "sea star"
+      },
+      {
+        "index": 33,
+        "query": "stingaree"
+      },
+      {
+        "index": 33,
+        "query": "stingaree ray"
+      },
+      {
+        "index": 34,
+        "query": "surgeonfish"
+      },
+      {
+        "index": 35,
+        "query": "triggerfish"
+      },
+      {
+        "index": 36,
+        "query": "turtle"
+      },
+      {
+        "index": 36,
+        "query": "sea turtle"
+      }
+    ]
+  ],
+  "anchors": [
+    [
+      "this is a photo of angelfish.",
+      "this is an underwater photo of angelfish.",
+      "this is a photo of angelfish, a laterally compressed fish with a tall body and prominent dorsal and anal fins."
+    ],
+    [
+      "this is a photo of batfish.",
+      "this is an underwater photo of batfish.",
+      "this is a photo of batfish, a deep-bodied fish with broad dorsal and anal fins."
+    ],
+    [
+      "this is a photo of butterflyfish.",
+      "this is an underwater photo of butterflyfish.",
+      "this is a photo of butterflyfish, a thin disc-shaped reef fish with a small pointed mouth."
+    ],
+    [
+      "this is a photo of clownfish.",
+      "this is an underwater photo of clownfish.",
+      "this is a photo of clownfish, a small anemonefish with a rounded body and contrasting bands."
+    ],
+    [
+      "this is a photo of conch.",
+      "this is an underwater photo of conch sea snail.",
+      "this is a photo of conch sea snail, a marine snail with a large spiral shell."
+    ],
+    [
+      "this is a photo of crab.",
+      "this is an underwater photo of crab.",
+      "this is a photo of crab, a shelled crustacean with a broad body, jointed legs and claws."
+    ],
+    [
+      "this is a photo of crocodilefish.",
+      "this is an underwater photo of crocodile fish.",
+      "this is a photo of crocodile fish, a bottom-dwelling fish with a broad flattened head and mottled body."
+    ],
+    [
+      "this is a photo of cuttlefish.",
+      "this is an underwater photo of cuttlefish.",
+      "this is a photo of cuttlefish, a broad flattened mantle with a continuous wavy fin and short arms."
+    ],
+    [
+      "this is a photo of dolphin.",
+      "this is an underwater photo of dolphin.",
+      "this is a photo of dolphin, a streamlined gray animal with a beak-like snout and curved dorsal fin."
+    ],
+    [
+      "this is a photo of electricray.",
+      "this is an underwater photo of electric ray.",
+      "this is a photo of electric ray, a flattened round disc with a thick tail."
+    ],
+    [
+      "this is a photo of fish.",
+      "this is an underwater photo of fish.",
+      "this is a photo of fish, an aquatic animal with a body, fins, gills and a tail."
+    ],
+    [
+      "this is a photo of flounder.",
+      "this is an underwater photo of flatfish.",
+      "this is a photo of flatfish, a flat oval camouflaged body with both eyes on one side."
+    ],
+    [
+      "this is a photo of frogfish.",
+      "this is an underwater photo of anglerfish.",
+      "this is a photo of anglerfish, a stout lumpy fish with limb-like fins and a fishing lure."
+    ],
+    [
+      "this is a photo of ghostpipefish.",
+      "this is an underwater photo of ghost pipefish.",
+      "this is a photo of ghost pipefish, a slender camouflaged fish with a tubular snout and ornate fins."
+    ],
+    [
+      "this is a photo of grouper.",
+      "this is an underwater photo of grouper fish.",
+      "this is a photo of grouper fish, a robust reef fish with a broad head and a large mouth."
+    ],
+    [
+      "this is a photo of jellyfish.",
+      "this is an underwater photo of jellyfish.",
+      "this is a photo of jellyfish, a soft bell-shaped marine animal with trailing tentacles."
+    ],
+    [
+      "this is a photo of leafyseadragon.",
+      "this is an underwater photo of leafy seadragon.",
+      "this is a photo of leafy seadragon, a slender marine fish with a tubular snout and leaf-like camouflage appendages."
+    ],
+    [
+      "this is a photo of lionfish.",
+      "this is an underwater photo of lionfish.",
+      "this is a photo of lionfish, a striped fish with large fan-shaped fins and long spines."
+    ],
+    [
+      "this is a photo of mantaray.",
+      "this is an underwater photo of manta.",
+      "this is a photo of manta, a broad diamond-shaped body with pointed wings and two head fins."
+    ],
+    [
+      "this is a photo of morayeel.",
+      "this is an underwater photo of moray.",
+      "this is a photo of moray, a long thick snake-like reef fish with an open toothed mouth."
+    ],
+    [
+      "this is a photo of octopus.",
+      "this is an underwater photo of octopus.",
+      "this is a photo of octopus, a bulbous soft head with eight flexible arms covered in suckers."
+    ],
+    [
+      "this is a photo of pagurian.",
+      "this is an underwater photo of hermit crab.",
+      "this is a photo of hermit crab, a crab carrying a borrowed spiral snail shell."
+    ],
+    [
+      "this is a photo of pipefish.",
+      "this is an underwater photo of pipefish.",
+      "this is a photo of pipefish, a very slender elongated fish with a small tubular snout."
+    ],
+    [
+      "this is a photo of piranha.",
+      "this is an underwater photo of piranha.",
+      "this is a photo of piranha, a deep-bodied freshwater fish with a blunt head and strong jaws."
+    ],
+    [
+      "this is a photo of ratfish.",
+      "this is an underwater photo of ratfish.",
+      "this is a photo of ratfish, a cartilaginous fish with a large head, broad pectoral fins and a tapering tail."
+    ],
+    [
+      "this is a photo of scorpionfish.",
+      "this is an underwater photo of scorpionfish.",
+      "this is a photo of scorpionfish, a stocky camouflaged fish with a broad head and spiny fins."
+    ],
+    [
+      "this is a photo of seacucumber.",
+      "this is an underwater photo of sea cucumber.",
+      "this is a photo of sea cucumber, a thick elongated soft body with a rough or warty surface."
+    ],
+    [
+      "this is a photo of seahorse.",
+      "this is an underwater photo of seahorse.",
+      "this is a photo of seahorse, an upright fish with a horse-shaped head and curled tail."
+    ],
+    [
+      "this is a photo of seal.",
+      "this is an underwater photo of true seal.",
+      "this is a photo of true seal, a streamlined animal with a round head and short flippers."
+    ],
+    [
+      "this is a photo of shark.",
+      "this is an underwater photo of shark.",
+      "this is a photo of shark, a cartilaginous fish with gill slits and prominent fins."
+    ],
+    [
+      "this is a photo of shrimp.",
+      "this is an underwater photo of shrimp.",
+      "this is a photo of shrimp, a translucent curved segmented body with many thin legs and long antennae."
+    ],
+    [
+      "this is a photo of slug.",
+      "this is an underwater photo of sea slug.",
+      "this is a photo of sea slug, a soft-bodied marine mollusk without a large external shell."
+    ],
+    [
+      "this is a photo of starfish.",
+      "this is an underwater photo of sea star.",
+      "this is a photo of sea star, a marine animal with several arms radiating from a central body."
+    ],
+    [
+      "this is a photo of stingaree.",
+      "this is an underwater photo of stingaree ray.",
+      "this is a photo of stingaree ray, a flattened ray with a broad disc-shaped body and a slender tail."
+    ],
+    [
+      "this is a photo of surgeonfish.",
+      "this is an underwater photo of surgeonfish.",
+      "this is a photo of surgeonfish, an oval laterally compressed fish with a narrow tail base."
+    ],
+    [
+      "this is a photo of triggerfish.",
+      "this is an underwater photo of triggerfish.",
+      "this is a photo of triggerfish, a deep-bodied fish with a small mouth and a stout dorsal spine."
+    ],
+    [
+      "this is a photo of turtle.",
+      "this is an underwater photo of sea turtle.",
+      "this is a photo of sea turtle, an animal with a hard oval shell and large swimming flippers."
+    ]
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "names": [
+    "Robots/instruments",
+    "Plants/sea-grass",
+    "Fish and vertebrates",
+    "Human divers",
+    "Reefs and invertebrates",
+    "Wrecks/ruins",
+    "Sand/sea-floor (& rocks)"
+  ],
+  "query_groups": [
+    [
+      {
+        "index": 0,
+        "query": "Robots/instruments"
+      },
+      {
+        "index": 1,
+        "query": "Plants/sea-grass"
+      },
+      {
+        "index": 2,
+        "query": "Fish and vertebrates"
+      },
+      {
+        "index": 3,
+        "query": "Human divers"
+      },
+      {
+        "index": 4,
+        "query": "Reefs and invertebrates"
+      },
+      {
+        "index": 5,
+        "query": "Wrecks/ruins"
+      },
+      {
+        "index": 6,
+        "query": "Sand/sea-floor (& rocks)"
+      }
+    ],
+    [
+      {
+        "index": 0,
+        "query": "underwater robot"
+      },
+      {
+        "index": 0,
+        "query": "remotely operated underwater vehicle"
+      },
+      {
+        "index": 0,
+        "query": "underwater instrument"
+      },
+      {
+        "index": 0,
+        "query": "remotely operated vehicle"
+      },
+      {
+        "index": 0,
+        "query": "underwater camera"
+      },
+      {
+        "index": 0,
+        "query": "autonomous underwater vehicle"
+      },
+      {
+        "index": 1,
+        "query": "seagrass"
+      },
+      {
+        "index": 1,
+        "query": "seaweed"
+      },
+      {
+        "index": 1,
+        "query": "kelp"
+      },
+      {
+        "index": 1,
+        "query": "aquatic plant"
+      },
+      {
+        "index": 1,
+        "query": "underwater vegetation"
+      },
+      {
+        "index": 1,
+        "query": "seagrass meadow"
+      },
+      {
+        "index": 1,
+        "query": "marine algae"
+      },
+      {
+        "index": 2,
+        "query": "fish"
+      },
+      {
+        "index": 2,
+        "query": "shark"
+      },
+      {
+        "index": 2,
+        "query": "sea turtle"
+      },
+      {
+        "index": 2,
+        "query": "dolphin"
+      },
+      {
+        "index": 2,
+        "query": "ray"
+      },
+      {
+        "index": 2,
+        "query": "eel"
+      },
+      {
+        "index": 2,
+        "query": "reef fish"
+      },
+      {
+        "index": 3,
+        "query": "scuba diver"
+      },
+      {
+        "index": 3,
+        "query": "swimmer"
+      },
+      {
+        "index": 3,
+        "query": "underwater diver"
+      },
+      {
+        "index": 3,
+        "query": "person wearing scuba equipment"
+      },
+      {
+        "index": 4,
+        "query": "coral reef"
+      },
+      {
+        "index": 4,
+        "query": "coral"
+      },
+      {
+        "index": 4,
+        "query": "sponge"
+      },
+      {
+        "index": 4,
+        "query": "jellyfish"
+      },
+      {
+        "index": 4,
+        "query": "octopus"
+      },
+      {
+        "index": 4,
+        "query": "starfish"
+      },
+      {
+        "index": 4,
+        "query": "sea urchin"
+      },
+      {
+        "index": 4,
+        "query": "sea anemone"
+      },
+      {
+        "index": 4,
+        "query": "coral colony"
+      },
+      {
+        "index": 4,
+        "query": "soft coral"
+      },
+      {
+        "index": 4,
+        "query": "hard coral"
+      },
+      {
+        "index": 4,
+        "query": "crab"
+      },
+      {
+        "index": 4,
+        "query": "lobster"
+      },
+      {
+        "index": 5,
+        "query": "shipwreck"
+      },
+      {
+        "index": 5,
+        "query": "underwater ruins"
+      },
+      {
+        "index": 5,
+        "query": "sunken ship"
+      },
+      {
+        "index": 5,
+        "query": "sunken boat"
+      },
+      {
+        "index": 5,
+        "query": "underwater wreckage"
+      },
+      {
+        "index": 6,
+        "query": "sand"
+      },
+      {
+        "index": 6,
+        "query": "seabed"
+      },
+      {
+        "index": 6,
+        "query": "rock"
+      },
+      {
+        "index": 6,
+        "query": "gravel"
+      },
+      {
+        "index": 6,
+        "query": "sandy seafloor"
+      },
+      {
+        "index": 6,
+        "query": "rocky seabed"
+      },
+      {
+        "index": 6,
+        "query": "ocean floor"
+      },
+      {
+        "index": 6,
+        "query": "seafloor sediment"
+      }
+    ]
+  ],
+  "anchors": [
+    [
+      "this is a photo of robots/instruments.",
+      "this is an underwater photo of underwater robots or instruments.",
+      "this is a photo of underwater robots or instruments, artificial underwater machines, sensors or tools with rigid manufactured parts."
+    ],
+    [
+      "this is a photo of plants/sea-grass.",
+      "this is an underwater photo of underwater plants or seagrass.",
+      "this is a photo of underwater plants or seagrass, aquatic vegetation with leaves, blades or stems growing underwater."
+    ],
+    [
+      "this is a photo of fish and vertebrates.",
+      "this is an underwater photo of fish or other aquatic vertebrates.",
+      "this is a photo of fish or other aquatic vertebrates, aquatic animals with bodies and swimming appendages, including fish and other vertebrates."
+    ],
+    [
+      "this is a photo of human divers.",
+      "this is an underwater photo of human divers.",
+      "this is a photo of human divers, people underwater with human heads, torsos, arms and legs, often wearing diving equipment."
+    ],
+    [
+      "this is a photo of reefs and invertebrates.",
+      "this is an underwater photo of reefs or marine invertebrates.",
+      "this is a photo of reefs or marine invertebrates, coral reef structures or marine animals without backbones, including varied attached and mobile forms."
+    ],
+    [
+      "this is a photo of wrecks/ruins.",
+      "this is an underwater photo of underwater wrecks or ruins.",
+      "this is a photo of underwater wrecks or ruins, submerged remains of human-made vehicles or structures, often broken or corroded."
+    ],
+    [
+      "this is a photo of sand/sea-floor (& rocks).",
+      "this is an underwater photo of sand, seafloor or rocks.",
+      "this is a photo of sand, seafloor or rocks, the underwater ground, including sediment, sand and rocky surfaces."
+    ]
+  ]
+}

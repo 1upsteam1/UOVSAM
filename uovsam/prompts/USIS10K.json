@@ -1,0 +1,150 @@
+{
+  "names": [
+    "wrecks/ruins",
+    "fish",
+    "reefs",
+    "aquatic plants",
+    "human divers",
+    "robots",
+    "sea-floor"
+  ],
+  "query_groups": [
+    [
+      {
+        "index": 0,
+        "query": "wrecks/ruins"
+      },
+      {
+        "index": 1,
+        "query": "fish"
+      },
+      {
+        "index": 2,
+        "query": "reefs"
+      },
+      {
+        "index": 3,
+        "query": "aquatic plants"
+      },
+      {
+        "index": 4,
+        "query": "human divers"
+      },
+      {
+        "index": 5,
+        "query": "robots"
+      },
+      {
+        "index": 6,
+        "query": "sea-floor"
+      }
+    ],
+    [
+      {
+        "index": 0,
+        "query": "underwater shipwreck"
+      },
+      {
+        "index": 0,
+        "query": "underwater ruins"
+      },
+      {
+        "index": 1,
+        "query": "underwater fish"
+      },
+      {
+        "index": 2,
+        "query": "underwater coral reef"
+      },
+      {
+        "index": 2,
+        "query": "underwater coral"
+      },
+      {
+        "index": 3,
+        "query": "underwater seagrass"
+      },
+      {
+        "index": 3,
+        "query": "underwater seaweed"
+      },
+      {
+        "index": 3,
+        "query": "underwater kelp"
+      },
+      {
+        "index": 3,
+        "query": "underwater aquatic plant"
+      },
+      {
+        "index": 4,
+        "query": "underwater scuba diver"
+      },
+      {
+        "index": 4,
+        "query": "underwater swimmer"
+      },
+      {
+        "index": 5,
+        "query": "underwater robot"
+      },
+      {
+        "index": 5,
+        "query": "underwater remotely operated underwater vehicle"
+      },
+      {
+        "index": 6,
+        "query": "underwater sand"
+      },
+      {
+        "index": 6,
+        "query": "underwater seabed"
+      },
+      {
+        "index": 6,
+        "query": "underwater rock"
+      },
+      {
+        "index": 6,
+        "query": "underwater gravel"
+      }
+    ]
+  ],
+  "anchors": [
+    [
+      "this is a photo of wrecks/ruins.",
+      "this is an underwater photo of underwater wrecks or ruins.",
+      "this is a photo of underwater wrecks or ruins, submerged remains of human-made vehicles or structures, often broken or corroded."
+    ],
+    [
+      "this is a photo of fish.",
+      "this is an underwater photo of fish.",
+      "this is a photo of fish, an aquatic animal with a body, fins, gills and a tail."
+    ],
+    [
+      "this is a photo of reefs.",
+      "this is an underwater photo of underwater reefs.",
+      "this is a photo of underwater reefs, reef structures formed by colonies of corals and other attached marine life."
+    ],
+    [
+      "this is a photo of aquatic plants.",
+      "this is an underwater photo of aquatic plants.",
+      "this is a photo of aquatic plants, underwater vegetation with leaves, blades, stems or fronds."
+    ],
+    [
+      "this is a photo of human divers.",
+      "this is an underwater photo of human divers.",
+      "this is a photo of human divers, people underwater with human heads, torsos, arms and legs, often wearing diving equipment."
+    ],
+    [
+      "this is a photo of robots.",
+      "this is an underwater photo of underwater robots.",
+      "this is a photo of underwater robots, manufactured underwater machines with rigid frames, housings, sensors or thrusters."
+    ],
+    [
+      "this is a photo of sea-floor.",
+      "this is an underwater photo of seafloor.",
+      "this is a photo of seafloor, the underwater ground surface, including sand, sediment and rocks."
+    ]
+  ]
+}

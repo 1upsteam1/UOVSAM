@@ -1,0 +1,84 @@
+{
+  "names": [
+    "holothurian",
+    "echinus",
+    "scallop",
+    "starfish"
+  ],
+  "query_groups": [
+    [
+      {
+        "index": 0,
+        "query": "holothurian"
+      },
+      {
+        "index": 1,
+        "query": "echinus"
+      },
+      {
+        "index": 2,
+        "query": "scallop"
+      },
+      {
+        "index": 3,
+        "query": "starfish"
+      }
+    ],
+    [
+      {
+        "index": 0,
+        "query": "sea cucumber"
+      },
+      {
+        "index": 0,
+        "query": "holothurian"
+      },
+      {
+        "index": 1,
+        "query": "sea urchin"
+      },
+      {
+        "index": 1,
+        "query": "echinus"
+      },
+      {
+        "index": 2,
+        "query": "scallop"
+      },
+      {
+        "index": 2,
+        "query": "scallop shell"
+      },
+      {
+        "index": 3,
+        "query": "starfish"
+      },
+      {
+        "index": 3,
+        "query": "sea star"
+      }
+    ]
+  ],
+  "anchors": [
+    [
+      "this is a photo of holothurian.",
+      "this is an underwater photo of sea cucumber.",
+      "this is a photo of sea cucumber, a thick elongated soft body with a rough or warty surface."
+    ],
+    [
+      "this is a photo of echinus.",
+      "this is an underwater photo of sea urchin.",
+      "this is a photo of sea urchin, a round marine animal densely covered in long sharp spines."
+    ],
+    [
+      "this is a photo of scallop.",
+      "this is an underwater photo of sea scallop.",
+      "this is a photo of sea scallop, a fan-shaped shell with strong radiating ribs and two small side wings."
+    ],
+    [
+      "this is a photo of starfish.",
+      "this is an underwater photo of sea star.",
+      "this is a photo of sea star, a marine animal with several arms radiating from a central body."
+    ]
+  ]
+}
