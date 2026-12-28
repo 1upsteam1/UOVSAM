@@ -31,6 +31,8 @@
   </a>
 </p>
 
+In the example above, SAM3 captures the fish’s outline but ranks *cinnamon clownfish* third. SigLIP2 ranks it first. UOVSAM keeps SAM3’s mask and uses SigLIP2’s class scores to guide instance ranking in **OVIS** and pixel voting in **OVSS**.
+
 <p align="center">
   <a href="assets/method.jpg">
     <img src="assets/method.jpg" width="100%" alt="UOVSAM architecture showing vocabulary-wide regional calibration, instance arbitration and semantic aggregation.">
